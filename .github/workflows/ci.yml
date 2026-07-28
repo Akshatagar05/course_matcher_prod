@@ -1,0 +1,64 @@
+name: CI
+
+# PR-1 fix: no CI/CD pipeline existed at all -- zero automated workflow
+# ran tests, lint, or type-checking, and nothing gated merges/deploys.
+# Every change (including every fix in this audit) previously shipped
+# without automated verification. This runs the full test suite, ruff,
+# and mypy on every push/PR.
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -e ".[dev]"
+
+      - name: Run tests
+        run: pytest --cov=course_matcher --cov-report=term-missing
+
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -e ".[dev]"
+
+      - name: ruff check
+        run: ruff check .
+
+      - name: mypy
+        # Informational for now, not gating: see pyproject.toml's
+        # [tool.mypy] comment -- this codebase never had type checking
+        # before this fix, so a from-day-one hard-gate would immediately
+        # block every PR on a backlog of pre-existing findings unrelated
+        # to whatever that PR actually changed. Tighten this to a hard
+        # gate (drop continue-on-error) once the pre-existing backlog
+        # (db/repository.py str-vs-list[str] boundary cases,
+        # ranking/scoring.py's Optional-sort typing -- see the audit
+        # report's PR-3 entry) is cleared.
+        run: mypy
+        continue-on-error: true

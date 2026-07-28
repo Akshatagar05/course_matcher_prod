@@ -1,0 +1,8 @@
+# Optional: real sentence-transformer embeddings instead of the default
+# TF-IDF backend. Pulls in torch -- can be a large install (hundreds of MB
+# to 1GB+) depending on your platform.
+#     pip install -r requirements.txt -r requirements-embeddings.txt
+# Then set COURSE_MATCHER_EMBEDDING_BACKEND=sentence_transformer
+
+-r requirements.txt
+sentence-transformers

@@ -1,0 +1,78 @@
+provider_name,prestige_score,tier_label
+Google,1.0,mega-cap tech
+Google Cloud,1.0,mega-cap tech
+Microsoft,1.0,mega-cap tech
+Amazon Web Services,1.0,mega-cap tech
+AWS,1.0,mega-cap tech
+Meta,0.95,mega-cap tech
+IBM,0.95,mega-cap tech
+Oracle,0.9,mega-cap tech
+SAP,0.9,mega-cap tech
+Salesforce,0.9,mega-cap tech
+Snowflake,0.9,enterprise software
+Red Hat,0.88,enterprise software
+Anthropic,0.95,mega-cap tech
+Cisco Learning and Certifications,0.9,networking/security
+Splunk Inc.,0.85,enterprise software
+"Fortinet, Inc.",0.85,security
+MathWorks,0.85,scientific computing
+SAS,0.85,analytics
+Dell,0.85,enterprise hardware
+DeepLearning.AI,0.95,AI education
+Pragmatic AI Labs,0.8,AI education
+Corporate Finance Institute,0.75,finance education
+Tableau Learning Partner,0.8,analytics
+Stanford University,0.95,university
+Yale University,0.95,university
+University of Pennsylvania,0.93,university
+Imperial College London,0.93,university
+University of Michigan,0.9,university
+Duke University,0.9,university
+Johns Hopkins University,0.9,university
+University of Illinois Urbana-Champaign,0.9,university
+Vanderbilt University,0.85,university
+University of Colorado Boulder,0.85,university
+University of Colorado System,0.85,university
+"University of California, Davis",0.85,university
+"University of California, Irvine",0.85,university
+"University of California, Santa Cruz",0.85,university
+University of California San Diego,0.85,university
+University of Minnesota,0.85,university
+University of Virginia,0.85,university
+Macquarie University,0.85,university
+Rice University,0.85,university
+Arizona State University,0.8,university
+University of London,0.85,university
+The State University of New York,0.8,university
+University at Buffalo,0.78,university
+INSEAD,0.9,business school
+Berklee,0.85,music/arts school
+California Institute of the Arts,0.85,arts school
+Yonsei University,0.82,university
+École Polytechnique Fédérale de Lausanne,0.9,university
+Coursera,0.7,ed-tech aggregator brand
+Pearson,0.72,ed-tech / publishing
+John Wiley & Sons,0.72,publishing
+Packt,0.65,ed-tech / publishing
+Simplilearn,0.62,ed-tech
+Scrimba,0.65,ed-tech
+Codio,0.6,ed-tech
+Infosec,0.68,security training
+KodeKloud,0.65,ed-tech
+Whizlabs,0.6,ed-tech
+Edureka,0.6,ed-tech
+EDUCBA,0.55,ed-tech
+Board Infinity,0.55,ed-tech
+LearnKartS,0.55,ed-tech
+LearnQuest,0.55,ed-tech
+SkillUp,0.55,ed-tech
+Skillshare,0.55,ed-tech
+Madecraft,0.6,ed-tech
+Starweaver,0.55,ed-tech
+Advancing Women in Tech,0.6,nonprofit / community
+Logical Operations,0.6,certification training
+CertNexus,0.62,certification training
+L&T EduTech,0.6,ed-tech
+SkillsBooster Academy,0.5,ed-tech
+Total Seminars,0.55,certification training
+"Automatic Data Processing, Inc. (ADP)",0.75,enterprise (HR/payroll)

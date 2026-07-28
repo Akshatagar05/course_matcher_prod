@@ -1,0 +1,464 @@
+searched_skill,course_title,provider,platform,description,duration,level,rating,certificate,price,url
+"Active Directory
+",COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+"Adobe Analytics
+",COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Airflow KubernetesExecutor,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Alamofire,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Alertmanager,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Amazon API Gateway,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Amazon CloudWatch,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Amazon Cognito,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Amazon DynamoDB,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Amazon EMR,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Amazon Kinesis,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Amazon Redshift,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Amazon Route 53,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Anchore Engine,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Anchore Enterprise,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Android Debug Bridge,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Android Enterprise,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Android Jetpack,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Android NDK,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Android SDK,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Android Studio,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Angular,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Anomali ThreatStream,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Ansible,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Anthropic Claude API,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Apache Airflow,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Apache Atlas,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Apache Atlas Hooks,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Apache Cassandra,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Apache Flink,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Apache Hadoop,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Apache Hive,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Apache Kafka,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Apache NiFi,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Apache Pulsar,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Apache Spark,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Apache Superset,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Apache Tomcat,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Apache ZooKeeper,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+API Gateway,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Aqua Security,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Argo CD,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Argo Workflows,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+ASP.NET Core Identity,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Auth0,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+AWS CloudFormation,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+AWS CloudFront,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+AWS CloudWatch,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+AWS Direct Connect,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+AWS EC2,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+AWS Glue,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+AWS Glue Data Catalog,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+AWS Lambda,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+AWS S3,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+AWS Security Hub,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Azure Active Directory,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Azure Data Factory,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Azure Data Lake,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Azure DevOps,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Azure DevOps Pipelines,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Azure DevOps Repos,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Azure Key Vault,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Azure Kubernetes Service,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Azure Monitor,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Azure Policy,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Azure Security Center,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Azure Synapse Analytics,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Azure Time Series Insights,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Azure Virtual Machines,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Backstage,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Bash,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+BGP,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+BigQuery,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+BrowserStack,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Bootstrap,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Burp Suite,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+C,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+C#,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+C++,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Chaos Engineering,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Checkmarx,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Checkmarx SAST,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Checkov,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Chef,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Chromatic Visual Tests,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Chrome DevTools,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+CircleCI,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Cisco ACI,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Cisco ASA,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Cisco IOS,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Clair,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+ClickHouse,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+CMake,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+CocoaPods,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Combine,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Confluence,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Container Security,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Core Animation,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Core Data,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+CrowdStrike Falcon,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+CSS,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+CSS3,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Cypress,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Dagger 2,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Databricks,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Datadog,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+dbt,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+dbt Cloud,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+dbt Core,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+dbt Power BI Connector,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+dbt Semantic Layer,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Dell Boomi,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Django,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Django REST,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+DNS,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Docker,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Docker Compose,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Elastic Kubernetes Service,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Elasticsearch,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Embeddings,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Envoy Proxy,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+ESLint,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+etcd,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Ethereum,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Evidently AI,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Express.js,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Faiss,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Falco,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+FastAPI,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Fastlane,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Figma,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Fivetran,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Flask,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Fluent Bit,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Fluentd,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Flutter,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Flux CD,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Fortify SCA,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Fortify WebInspect,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Git,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+GitHub,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+GitHub Actions,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+GitLab,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+GitLab CI,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Go,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Google Analytics,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Google Cloud Build,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Google Cloud Functions,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Google Cloud IAM,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Google Cloud Logging,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Google Cloud Monitoring,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Google Cloud Pub/Sub,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Google Cloud Storage,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Google Data Catalog,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Google Kubernetes Engine,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Gradle,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Gradle Enterprise,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Grafana,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+GraphQL,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Graylog,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Great Expectations,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+gRPC,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Guardrails for AI,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Hadoop HDFS,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+HAProxy,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+HashiCorp Terraform,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Helm,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Hibernate,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Hilt,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+HTML,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+HTML5,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+HTTP,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+HTTP/2,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+HTTP/3,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+HubSpot CRM,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Hugging Face Datasets,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Hugging Face Evaluate,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Hugging Face Transformers,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Hyper-V,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+IPsec,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Istio,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Istio Ingress,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Jaeger,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Java,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+JavaScript,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+JAX,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Jenkins,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Jest,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Jetpack Compose,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Jira,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Jira Service Management,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+JSON,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+JSON Schema,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+JSON Web Token,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Juniper Junos,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+JUnit5,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Jupyter Notebook,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Kafka Connect,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Kafka Streams,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Karma,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Keras,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Kotlin,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Kotlin Coroutines,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Kotlin Flow,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Kotlin Multiplatform,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+KServe,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Kubectl,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Kubeflow,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Kubernetes,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Kubernetes MQTT Operator,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Kubernetes Network Policies,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Kustomize,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+LangChain,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+LDAP,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+LightGBM,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Lighthouse,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Linkerd,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Linux,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Linux Networking,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+LiveData,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+LlamaIndex,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Logstash,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Loki,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Looker,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Looker Studio,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Matplotlib,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Maven,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Memcached,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Metabase,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Micro Frontends,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Microservices Architecture,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Microsoft Excel,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Microsoft Intune,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Microsoft SQL Server,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Microsoft Teams,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Milvus,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+MLflow,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+ModSecurity,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+MongoDB,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+MPLS,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+MuleSoft Anypoint,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+MySQL,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Nagios,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+NATS,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+New Relic,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Nginx,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+NLTK,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Node.js,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+npm,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+NumPy,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+NVIDIA CUDA,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+NVIDIA TensorRT,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+NVIDIA Triton,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+OAuth2,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Objective-C,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Okta,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+ONNX,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+ONNX Runtime,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Open Policy Agent,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+OpenAI API,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+OpenAPI,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+OpenCV,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+OpenEthereum,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+OpenID Connect,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+OpenMetadata,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+OpenShift,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+OpenTelemetry,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+OpenVPN,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Opsgenie,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Oracle Database,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Oracle Identity Manager,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+OSPF,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+OWASP Dependency-Check,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+OWASP Top 10,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+OWASP ZAP,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Pa11y,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Pa11y CI,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Packer,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+PagerDuty,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Pandas,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Parasoft C/C++ test,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Parity Ethereum,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Pentaho Data Integration,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+PingFederate,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Playwright,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+PostgreSQL,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Postman,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Power BI,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+PowerShell,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Prettier,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Prometheus,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Prompt Engineering,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Protocol Buffers,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Puppet,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+PyTest,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Python,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+PyTorch,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+PyTorch Lightning,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+R,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+RabbitMQ,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Raft,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+React,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+React Native,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+React Native Reanimated,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+React Navigation,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+React Query,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+React Router,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+React Server Components,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+React Testing Library,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Redis,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Redux,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Redux Toolkit,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+REST APIs,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Rest Assured,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Retrofit,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Rollup,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Room,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Rust,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+RxJava,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+RxJS,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+SailPoint IdentityIQ,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Salesforce,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Salesforce Marketing Cloud,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Salesforce Service Cloud,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+SaltStack,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+SAML 2.0,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Sass,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Scikit-learn,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Screen Reader Analyzer,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Seaborn,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Security Onion,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Seldon Core,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Selenium,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Selenium Grid,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Selenium WebDriver,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Sentry,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Sequelize,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+ServiceNow,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Siteimprove Accessibility,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Slack,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Snort,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Snowflake,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Snyk,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+SoapUI,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Solidity,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+SonarQube,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+spaCy,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Spark MLlib,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Spinnaker,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Splunk,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Splunk SOAR,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Spring Boot,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Spring Integration,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Spring Security,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+SQL,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+SQLAlchemy,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Suricata,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Swagger UI,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Swift,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Swift Package Manager,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+SwiftUI,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Sysdig Secure,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Syslog-ng,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Tableau,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Tailwind CSS,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Talend,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Talend Data Integration,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Talend Open Studio,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+TCP/IP,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Tekton,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+TensorFlow,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+TensorFlow Serving,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Terraform,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+TestNG,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+TestRail,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+TestFlight,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Threat Modeling,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Trivy,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+TypeScript,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+UDP,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+UIKit,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Storybook,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+UserTesting,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+ViewModel,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Vite,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+VMware NSX,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+VMware vSphere,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Vue.js,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+VXLAN,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Web Vitals Extension,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Web3.js,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+web3.py,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+web3modal,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Webpack,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Webpack Dev Server,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Webpack Module Federation,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+WebSockets,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Weights and Biases,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Windows Defender,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Windows Event Viewer,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Windows Server,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Wireshark,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Xcode,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+XGBoost,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+YAML,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Zabbix,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Zapier,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Zapier Tables,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Zeek,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Zero Trust Architecture,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+ZeroMQ,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Zipkin,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+ServiceNow ITSM,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+ServiceNow ITOM,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+ServiceNow ITBM,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+ServiceNow SecOps,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+ServiceNow HR Service Delivery,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+ServiceNow CMDB,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+ServiceNow Discovery,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+ServiceNow Service Portal,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+ServiceNow Flow Designer,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+ServiceNow Business Rules,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+ServiceNow Client Scripts,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+ServiceNow Script Includes,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+ServiceNow UI Policies,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+ServiceNow UI Actions,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+ServiceNow ACLs,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+ServiceNow REST APIs,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+ServiceNow GRC,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+SAP ECC,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+SAP S/4HANA,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+SAP ABAP,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+SAP ABAP OO,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+SAP Fiori,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+SAP UI5,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+SAP BTP,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+SAP CPI,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+SAP PI/PO,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+SAP BW/4HANA,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Salesforce Sales Cloud,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Salesforce Experience Cloud,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Salesforce Commerce Cloud,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Salesforce Health Cloud,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Salesforce Financial Services Cloud,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Salesforce Apex,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Salesforce Lightning Web Components,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Workday HCM,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Workday Financial Management,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Workday Payroll,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Workday Recruiting,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Workday Time Tracking,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Workday Absence Management,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Workday Security Configuration,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Workday Business Process Framework,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Workday Reporting,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Workday Calculated Fields,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Enterprise Application Integration,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+iPaaS,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Enterprise Service Bus,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+Identity Governance,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943
+SOX Compliance,COURSE,Cisco,Cisco U.,,,,,Yes,Free/Paid,https://u.cisco.com/courses/investigate-ot-network-traffic-with-pcap-cisco-cyber-vision-28943

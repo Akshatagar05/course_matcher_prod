@@ -1,0 +1,16 @@
+# Testing/linting dependencies -- matches the `[dev]` extra in pyproject.toml.
+#     pip install -r requirements.txt -r requirements-dev.txt
+# is equivalent to
+#     pip install -e ".[dev]"
+
+-r requirements.txt
+pytest==9.1.1
+pytest-cov==7.1.0
+# PR-3 fix: no linting/type-checking was configured despite extensive
+# type hints used consistently throughout the codebase -- type-hint
+# drift went undetected and style/quality inconsistencies weren't caught
+# automatically. See pyproject.toml's [tool.ruff] / [tool.mypy] sections
+# and PR-1's CI workflow (.github/workflows/ci.yml), which runs both on
+# every PR.
+ruff==0.15.5
+mypy==1.19.0

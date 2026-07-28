@@ -1,0 +1,26 @@
+# Core runtime dependencies, pinned to the versions this project was
+# actually built and tested against.
+#
+# CFG-2 fix: pyproject.toml is still the source of truth (this is what
+# `pip install -e .` reads), but its [project.dependencies] list now
+# carries these EXACT SAME pins -- not the open ranges it used to have
+# ("numpy", sqlalchemy>=2.0, ...) alongside this file's exact pins.
+# `pip install -e .` and `pip install -r requirements.txt` are guaranteed
+# to resolve the same direct-dependency versions now; see
+# requirements-lock.txt (CFG-3) for the full pinned transitive graph if
+# you need bit-for-bit reproducibility beyond just these direct pins.
+# This file still exists for tooling that specifically expects a
+# requirements.txt (some CI/deployment systems, `pip install -r ...`
+# habits, Dependabot, etc.) -- if you change a version, change it in
+# BOTH files together.
+
+numpy==2.4.4
+scikit-learn==1.8.0
+groq==1.5.0
+sqlalchemy==2.0.51
+pydantic==2.13.4
+pydantic-settings==2.14.2
+click==8.3.1
+tenacity==9.1.4
+openpyxl==3.1.5
+alembic==1.18.5
